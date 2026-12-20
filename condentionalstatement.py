@@ -1,5 +1,6 @@
-# write a  program to check for a login is correct
-user = input("pls enter the login detail ").lower()
+# write a program to decide to purchase a car if the user has the money
+user = input("Do you have enough money to purchase a car? (yes/no): ").lower()
 
-if user == "OYEWOLE IBRAHIM".lower():
-    print("YES THE LOGIN IS CORRECT")
+# check to see if the user have the money
+if user == "yes".lower():
+    print("YOU CAN BUY THE CAR")
