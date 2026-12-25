@@ -1,47 +1,44 @@
 
-# make a list of three people
-invitees = ["Kenny", "Kenzoly", "Stephen"]
+# In this we will learn the basic syntax and the usage of list in python
 
-print(invitees[0], "you are invited to my birthday party!")
-print(invitees[1], "you are invited to my birthday party!")
-print(invitees[2], "you are invited to my birthday party!")
+goods = ["Pepsi", "Coke", "Fanta", "Sprite",
+         "Goldberg", "7up", "Mirinda",
+         "Mountain Dew", "wine"]  # initialised a list variable
 
-print(invitees[0], "Could not make it to the dinner.\nSo I will be inviting IBRAHIM.")
+print("This are the items in the list:\n", goods)
+new_goods = goods[5] = "33"
+print("\n", goods)
+print(new_goods)
 
-invitees[0] = "Ibrahim"
+# Add new item to the list
+goods.append("Red Bull")
+print("\n", goods)
+print("\n", goods[-1])
 
-print(invitees[0], "you are invited to my birthday party!")
-print(invitees[1], "you are invited to my birthday party!")
-print(invitees[2], "you are invited to my birthday party!")
+new_stock = goods
+print(new_stock)
+new_stock[1] = "American Cola"
+print(new_stock)
 
-invitees.insert(0, "Baraka")
-invitees.insert(2, "Moses")
-invitees.append("Taiwo")
+new_stock = goods
+print(new_stock)
+new_stock[6] = "Bigi tropical"
+print(new_stock)
 
-print()
+# Inserting element
+new_stock.insert(4, "Trophy")
+print(new_stock)
 
-print(invitees[0], "you are invited to my birthday party!")
-print(invitees[1], "you are invited to my birthday party!")
-print(invitees[2], "you are invited to my birthday party!")
-print(invitees[3], "you are invited to my birthday party!")
-print(invitees[4], "you are invited to my birthday party!")
-print(invitees[5], "you are invited to my birthday party!")
+# Applying different types of item removal
+del new_stock[6]  # del an item by the number of its index
+print(new_stock)
+new_stock.remove("Goldberg")  # removes an item by its name
 
-removed_invitee = invitees.pop()
-print("Unfortunately,", removed_invitee, "could not make it to the birthday party.")
+print(new_stock)
 
-removed_invitee = invitees.pop()
-print("Unfortunately,", removed_invitee, "could not make it to the birthday party.")
-
-removed_invitee = invitees.pop()
-print("Unfortunately,", removed_invitee, "could not make it to the birthday party.")
-
-removed_invitee = invitees.pop()
-print("Unfortunately,", removed_invitee, "could not make it to the birthday party.")
-
-print(invitees)
-
-del invitees[0]
-del invitees[0]
-
-print(invitees)
+# Using pop()
+deleted_value = new_stock.pop()  # removes item from the last index of the list
+print(deleted_value)
+print(new_stock)
+new_stock.pop(-2)
+print(new_stock)
