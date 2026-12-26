@@ -1,17 +1,17 @@
-# write a program to store the names of my friends  
-names = ("ADE", "KENNY", "BARAKAT", "TAIWO", "MORIDAT", "IBRAHIM") #initialisted a list variable
+# A program to pratice nested if statement
+gender = input("What's your gender? ")
 
-# let print the name of each of my names
-item1 = names[0] # this will print the first elements
-item2 = names[1] # this will print the second elements
-item3 = names[2] # this will print the third elements
-item4 = names[3] # this will print the fourth elements
-item5 = names[4] # this will print the fifth elements
-item6 = names[5] # this will print the sixth elements
-
-print(item1)
-print(item2)
-print(item3)
-print(item4)
-print(item5)
-print(item6)
+if gender == 'boy':
+    print("you are lucky you are a boy")
+    height = input("Your height pls? ")
+    if height == 'tall':
+        print("you are a long man")
+        wears = input("Do you like wears sneakers")
+        if wears == 'yes':
+            print("YOU ARE A BIG BOY")
+        else:
+            print("You are close to being big boy \nTry wearing sneakers")
+    else:
+        print("you are too short for this")
+else:
+    print("then you are a girl")
