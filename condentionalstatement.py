@@ -12,6 +12,12 @@ print()
 print(goods[8] )
 
 # we can figure an item from the end of a list even without knowing the length of the list
+print()
+print(goods[-3]) # this prints the last element in the list
+
+item3 = goods[2] # this will get the third element of the list
+if item3 :
+    print("The third element of the list is", item3)
 
 
 
